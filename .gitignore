@@ -1,0 +1,35 @@
+# Compiled files
+*.class
+
+# Logs
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build folders
+bin/
+out/
+target/
+
+# Temporary files
+*.tmp
+
+# Environment variables (important)
+.env
+
+# Firebase config (if added later)
+google-services.json
